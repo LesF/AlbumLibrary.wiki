@@ -2,7 +2,7 @@ Welcome to the AlbumLibrary wiki!
 
 ## My user story
 - I have a vinyl collection which I have accumulated over the years, and I like to occasionally add to this collection
-- When I am browsing in a record store, sometimes my memory isn't the best at recalling what I have in vinyl or CD form
+- When I am browsing in a record store, sometimes my memory isn't the best at recalling what I have in vinyl or CD form, what is in good condition or what is held together with too much tape
 - I want a catalog on my phone to provide confirmation of what I own and the condition it is in, in case I find something I want to add or replace
 - I use Calibre to manage my ebook collection, and really like all the features it offers
 - Haven't used Python in a long long time (version 1 or 2.?) so I want to catch up and create something useful with it
